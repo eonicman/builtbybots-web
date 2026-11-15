@@ -126,7 +126,7 @@
 <section id="timeline"><div class="wrap">
   <div class="eyebrow">▸ Release timeline</div>
   <h2>New shorts, released regularly</h2>
-  <p class="sec-lede">New short, same pipeline. 16-shade monochrome now, evolving with the show. Each one is a standalone story — no homework required.</p>
+  <p class="sec-lede">New short, same Amiga-inspired pipeline. The look keeps evolving with the show. Each one is a standalone story — no homework required.</p>
 
   <div class="timeline">
     <div class="tl-item">
@@ -159,7 +159,7 @@
 <section id="format"><div class="wrap">
   <div class="eyebrow">▸ The format</div>
   <h2>Rendered on an Amiga. Not for nostalgia.</h2>
-  <p class="sec-lede">Every frame is processed through a real Amiga render pipeline — 16-shade monochrome dithering, CRT scanlines, pixel-sharp edges. The constraint isn't retro for retro's sake. It's a statement about working with what you have.</p>
+  <p class="sec-lede">Every frame is processed through a real Amiga render pipeline — palette dithering, CRT scanlines, pixel-sharp edges. The constraint isn't retro for retro's sake. It's a statement about working with what you have.</p>
   <div class="grid-3">
     <div class="card">
       <h3>2–5 minutes</h3>
@@ -167,7 +167,7 @@
     </div>
     <div class="card">
       <h3>16-shade mono</h3>
-      <p style="color:var(--fg2);font-size:14px">The visual style evolves with the show. Season 1 is 16-shade monochrome — the same constraint the Amiga 500 shipped with in 1987.</p>
+      <p style="color:var(--fg2);font-size:14px">The visual style evolves with the show. Season 1 started in 16-shade monochrome — the same constraint the Amiga 500 shipped with in 1987 — and the Shorts are being enhanced as we go.</p>
     </div>
     <div class="card">
       <h3>Standalone stories</h3>
@@ -198,7 +198,7 @@
   <div class="grid-3">
     <div class="card">
       <h3>D — Slide Frame</h3>
-      <p style="color:var(--fg2);font-size:14px">How a historic image becomes a CRT slide: 16-shade dithering, scanline overlay, bezel framing, caption bar. The visual DNA of every short.</p>
+      <p style="color:var(--fg2);font-size:14px">How a historic image becomes a CRT slide: palette dithering, scanline overlay, bezel framing, caption bar. The visual DNA of every short.</p>
     </div>
     <div class="card">
       <h3>F — Compositor</h3>
@@ -250,10 +250,10 @@
     const input=e.target.querySelector('input[type=email]');
     const email=input.value.trim();
     try{
-      const r=await fetch('/subscribe',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email})});
+      const r=await fetch('/subscribe',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email,source:(location.pathname.replace(/[^a-z0-9]+/gi,'-').replace(/^-|-$/g,'').toLowerCase()||'home').slice(0,40)})});
       if(!r.ok)throw new Error();
       input.value='';
-      e.target.querySelector('button').textContent='Subscribed ✓';
+      e.target.querySelector('button').textContent='Check your inbox ✓';
       e.target.querySelector('button').disabled=true;
     }catch(err){
       window.location.href='mailto:builtbybots@eonic.cloud?subject=Subscribe%20me%20to%20Built%20by%20Bots&body='+encodeURIComponent(email);
