@@ -20,7 +20,12 @@ New in this build: ANIM-5 animation export
   Save an animation as an Amiga ANIM-5 file (Save picture, format "anim").
   Files play in DPaint 4.5 (A1200 AGA, A4000), MultiView with anim.datatype
   and ViewTEK (A500+ with Kickstart 2.04). Load ANIM files as usual; GrafX2
-  edits them frame by frame (it has no play button).
+  edits them frame by frame.
+
+New in build 2: Play
+  Right-click the "next frame" button once: the animation plays at its frame
+  timings until you press a key or click. Hold the right button instead to
+  play only while held (as before).
 
 Known issue
   The filename box does not accept ':' so you cannot type a path such as
