@@ -114,7 +114,7 @@
   .bitz-hero p.lede{color:var(--fg2);font-size:17px;max-width:720px}
   .slot-card{background:var(--card2);border:1px solid var(--border);border-radius:4px;padding:22px 24px;margin-bottom:14px;display:flex;gap:18px;align-items:flex-start;flex-wrap:wrap}
   .slot-card:hover{border-color:rgba(53,243,154,.35)}
-  .slot-art{flex:0 0 auto;border:1px dashed var(--border2);border-radius:2px;padding:10px;background:#0b100d;text-align:center;min-width:190px}
+  .slot-art{flex:0 0 auto;border:1px dashed var(--border2);border-radius:2px;padding:10px;background:#0b100d;text-align:center;min-width:190px;box-shadow:inset 1px 1px 0 #fff,inset -1px -1px 0 #000}
   .slot-info{flex:1 1 320px}
   .slot-info h3{color:var(--glow);font-size:19px;margin-bottom:4px}
   .slot-info .where{font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--fg3);margin-bottom:8px}
@@ -123,7 +123,7 @@
   .price small{display:block;font-size:11px;color:var(--fg3);letter-spacing:.06em}
   .founding{background:rgba(167,139,250,.08);border:1px solid var(--purple);border-radius:4px;padding:16px 20px;margin:20px 0;font-size:14px;color:var(--fg2)}
   .founding b{color:var(--purple2)}
-  .unit{position:relative;image-rendering:pixelated;border-radius:2px}
+  .unit{position:relative;image-rendering:pixelated;border-radius:2px;box-shadow:inset 1px 1px 0 #fff,inset -1px -1px 0 #000}
   .sample-tag{font-family:var(--mono);font-size:9px;letter-spacing:.12em;color:var(--purple2);margin-top:5px;display:block}
   .your-here{border:1px dashed #2f4a3c;color:var(--fg3);font-family:var(--mono);font-size:11px;letter-spacing:.1em;padding:26px 10px;display:block;text-align:center}
   .rule-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:8px}
@@ -150,15 +150,15 @@
 
   <div class="slot-card">
     <div class="slot-art"><span class="your-here" style="width:468px;height:60px;line-height:50px">468×60 — your banner here</span></div>
-    <div class="slot-info"><h3>The Billboard</h3><div class="where">homepage bit-strip + arcade margin</div>
+    <div class="slot-info"><h3>The Billboard</h3><div class="where">homepage bit-strip + arcade margin + /shows/ header</div>
       <p>The 1996 standard banner, hand-placed above the fold on the two pages people wander to. Two slots only.</p></div>
     <div class="price">$29<small>/mo</small></div>
   </div>
 
   <div class="slot-card">
     <div class="slot-art"><span class="your-here" style="width:600px;height:200px;line-height:180px">600×200 — takeover card</span></div>
-    <div class="slot-info"><h3>The Front Page</h3><div class="where">homepage hero slot + /shows/ + BBS MOTD line</div>
-      <p>One slot, period. Big card at the top of the homepage, the shows index, and a line in the BBS message of the day.</p></div>
+    <div class="slot-info"><h3>The Front Page</h3><div class="where">homepage takeover slot (nav → live-note strip) + /shows/ + BBS MOTD line</div>
+      <p>One slot, period. On the homepage it sits between nav and the live-note strip — highest-attention space that never pushes the hero — plus the /shows/ index and a BBS MOTD line. Never auto-rotates; one buyer outright.</p></div>
     <div class="price">$79<small>/mo</small></div>
   </div>
 
@@ -175,8 +175,8 @@
   <p style="color:var(--fg2);font-size:15px;margin-bottom:14px">Every slot with no external buyer rotates a house unit for our own work. Nothing sits empty, nothing blinks angrily at the ceiling. Two live samples:</p>
   <div class="slot-card" style="align-items:center">
     <div class="slot-art">
-      <div class="unit" style="width:468px;height:60px;background:linear-gradient(90deg,#0d1410,#111a16);border:1px solid var(--purple);font-family:var(--mono);color:var(--purple2);display:flex;align-items:center;justify-content:center;gap:12px">
-        <span style="font-size:15px">☎ ARIA</span><span style="color:var(--fg3);font-size:11px">receptionist bot · answers, books, remembers</span><span style="font-size:13px;color:var(--glow)">$49/mo ▸</span>
+      <div class="unit" style="width:468px;height:60px;background:#111a16;border:1px solid var(--purple);font-family:var(--mono);color:var(--purple2);display:flex;align-items:center;justify-content:center;gap:12px">
+        <span style="font-size:15px">[PH] ARIA</span><span style="color:var(--fg3);font-size:11px">receptionist bot · answers, books, remembers</span><span style="font-size:13px;color:var(--glow)">$49/mo ▸</span>
       </div>
       <span class="sample-tag">SAMPLE — HOUSE UNIT (ARIA), NOT FOR SALE AS A SLOT</span>
     </div>
@@ -184,8 +184,8 @@
   </div>
   <div class="slot-card" style="align-items:center">
     <div class="slot-art">
-      <div class="unit" style="width:468px;height:60px;background:linear-gradient(90deg,#111a16,#0d1410);border:1px solid var(--glow);font-family:var(--mono);color:var(--glow2);display:flex;align-items:center;justify-content:center;gap:12px">
-        <span style="font-size:15px">👕 THE STORE</span><span style="color:var(--fg3);font-size:11px">Gear &amp; Bolt, team tees, bumper stickers</span><span style="font-size:13px;color:var(--glow)">builtbybots.show/store ▸</span>
+      <div class="unit" style="width:468px;height:60px;background:#111a16;border:1px solid var(--glow);font-family:var(--mono);color:var(--glow2);display:flex;align-items:center;justify-content:center;gap:12px">
+        <span style="font-size:15px">THE STORE</span><span style="color:var(--fg3);font-size:11px">Gear &amp; Bolt, team tees, bumper stickers</span><span style="font-size:13px;color:var(--glow)">builtbybots.show/store ▸</span>
       </div>
       <span class="sample-tag">SAMPLE — HOUSE UNIT (MERCH), NOT FOR SALE AS A SLOT</span>
     </div>
